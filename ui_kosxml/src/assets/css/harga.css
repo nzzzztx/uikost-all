@@ -1,0 +1,217 @@
+.harga-section {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+}
+
+.harga-wrapper {
+  width: 100%;
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  min-height: auto;
+}
+
+.harga-left {
+  position: relative;
+  background-image: url("../img/hargapage.png");
+  background-size: cover;
+  background-position: center;
+  overflow: hidden;
+}
+
+.harga-left::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to right,
+    rgba(0, 0, 0, 0) 60%,
+    rgba(0, 0, 0, 0.85) 100%
+  );
+}
+
+.harga-left img {
+  position: absolute;
+  bottom: -75px;
+  left: 50%;
+  height: 75%;
+  width: auto;
+  object-fit: contain;
+  z-index: 2;
+}
+
+.harga-right {
+  background: #000;
+  color: #fff;
+  padding: 120px 80px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.harga-right h2 {
+  font-size: 36px;
+  font-weight: 800;
+  margin-bottom: 14px;
+}
+
+.harga-desc {
+  font-size: 15px;
+  line-height: 1.7;
+  opacity: 0.9;
+  max-width: 520px;
+  margin-bottom: 22px;
+}
+
+.harga-card {
+  position: relative;
+  border: 1px dashed rgba(255, 255, 255, 0.3);
+  border-radius: 18px;
+  padding: 28px;
+  max-width: 520px;
+}
+
+.harga-badge {
+  position: absolute;
+  top: -18px;
+  right: -18px;
+  background: #ff6a00;
+  color: #fff;
+  font-weight: 700;
+  font-size: 12px;
+  padding: 10px 14px;
+  border-radius: 999px;
+}
+
+.harga-price {
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  margin-bottom: 18px;
+}
+
+.harga-price .rp {
+  font-size: 16px;
+  color: #ff6a00;
+  font-weight: 700;
+}
+
+.harga-price .nominal {
+  font-size: 42px;
+  font-weight: 800;
+  color: #ff6a00;
+}
+
+.harga-price .durasi {
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+.harga-list {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 22px;
+}
+
+.harga-list li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 14px;
+  margin-bottom: 12px;
+}
+
+.harga-list img {
+  width: 18px;
+}
+
+.btn-harga {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  background: #ff6a00;
+  color: #fff !important;
+  padding: 14px;
+  border-radius: 12px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.btn-harga img {
+  width: 18px;
+}
+
+@media (max-width: 1024px) {
+  .harga-left {
+    min-height: 300px;
+  }
+
+  .harga-left img {
+    left: 50%;
+    bottom: -10%;
+    transform: translateX(-50%);
+    height: 80%;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) and (orientation: landscape) {
+  .harga-wrapper {
+    grid-template-columns: 1.05fr 1fr; 
+  }
+
+  .harga-left img {
+    left: 65%;             
+    bottom: -50px;          
+    height: 80%;            
+    transform: translateX(-50%);
+  }
+
+  .harga-left::after {
+    background: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0) 55%,
+      rgba(0, 0, 0, 0.9) 100%
+    );
+  }
+
+  .harga-right {
+    padding: 100px 64px; 
+  }
+}
+
+@media (max-width: 900px) {
+  .harga-wrapper {
+    grid-template-columns: 1fr;
+  }
+
+  .harga-left {
+    min-height: 420px;
+    display: none;
+  }
+
+  .harga-left img {
+    left: 65%;
+    bottom: -20%;
+    transform: translateX(-50%);
+    height: 80%;
+    display: none;
+  }
+
+  .harga-right {
+    padding: 60px 24px;
+    text-align: center;
+  }
+
+  .harga-card {
+    margin: 0 auto;
+  }
+
+  .harga-right p {
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 400px;       
+    text-align: center;
+    line-height: 1.5;
+  }
+}

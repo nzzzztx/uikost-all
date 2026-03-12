@@ -1,0 +1,54 @@
+.penghuni-card {
+  background: linear-gradient(180deg, #171717, #101010);
+  border-radius: 14px;
+  border: 1px solid rgba(255,255,255,0.06);
+  padding: 20px;
+}
+
+.penghuni-card h4 {
+  font-size: 14px;
+  font-weight: 600;
+  color: #f9fafb;
+  margin-bottom: 16px;
+}
+
+.penghuni-form {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px 18px;
+}
+
+.penghuni-form label {
+  font-size: 12px;
+  color: #9ca3af;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.penghuni-form input,
+.penghuni-form textarea {
+  width: 100%;
+  background: #0f0f0f;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 12px;
+  color: #e5e7eb;
+}
+
+.penghuni-form textarea {
+  min-height: 80px;
+  resize: none;
+}
+
+.radio-group {
+  display: flex;
+  gap: 14px;
+  font-size: 12px;
+  color: #e5e7eb;
+}
+
+.chip.danger {
+  background: rgba(239,68,68,0.15);
+  color: #ef4444;
+}

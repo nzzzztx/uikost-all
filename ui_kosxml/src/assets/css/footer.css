@@ -1,0 +1,40 @@
+.footer {
+  width: 100%;
+  background: #ffffff;
+  border-top: 1px solid var(--border);
+
+  height: auto;
+  min-height: unset;
+}
+
+.footer-container {
+  max-width: 720px;
+  margin: 0 auto;
+
+  padding: 16px 16px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.footer p {
+  margin: 0;
+  font-size: 12px;
+  color: var(--muted);
+  text-align: center;
+  line-height: 1.4;
+}
+
+.footer strong {
+  color: var(--primary);
+}
+
+@media (max-width: 640px) {
+  .footer-container {
+    padding: 28px 16px;
+  }
+
+  .footer p {
+    font-size: 12px;
+  }
+}

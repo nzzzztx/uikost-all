@@ -1,0 +1,128 @@
+.testimoni-section {
+  padding: 90px 0;
+  background: #fff;
+  margin-bottom: 0 50%;
+}
+
+.testimoni-header {
+  max-width: 720px;
+  margin: 0 auto 48px;
+  text-align: center;
+}
+
+.testimoni-header h2 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #ff6a00;
+}
+
+.testimoni-header p {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.6;
+}
+
+.testimoni-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.testimoni-track {
+  display: flex;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  cursor: grab;
+  scroll-behavior: smooth;
+}
+
+.testimoni-track:active {
+  cursor: grabbing;
+}
+
+.testimoni-track::-webkit-scrollbar {
+  display: none;
+}
+
+.testimoni-page {
+  flex: 0 0 100%;
+  display: flex;
+  gap: 32px;
+  scroll-snap-align: start;
+}
+
+.testimoni-card {
+  flex: 1;
+  background: #fff;
+  border: 2px solid #ff6a00;
+  border-radius: 18px;
+  padding: 24px 26px 26px;
+  position: relative;
+}
+
+.quote {
+  position: absolute;
+  top: 18px;
+  right: 20px;
+  font-size: 40px;
+  font-weight: 900;
+  color: #ff6a00;
+}
+
+.testimoni-text {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #111827;
+  margin-bottom: 24px;
+}
+
+.testimoni-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: black;
+}
+
+.testimoni-user img {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+}
+
+.testimoni-user h4 {
+  font-size: 14px;
+  font-weight: 700;
+  margin: 0;
+}
+
+.testimoni-user span {
+  font-size: 12px;
+  color: #6b7280;
+}
+
+@media (max-width: 1024px) {
+  .testimoni-card {
+    flex-direction: column;
+    gap: 24px;
+    margin: 0 20px;
+    padding: 0 auto;
+  }
+}
+
+@media (max-width: 1024px) and (orientation: landscape) {
+  .testimoni-card {
+    flex-direction: column;
+    gap: 24px;
+    margin: 0 20px;
+    padding: 0 auto;
+  }
+}
+
+@media (max-width: 768px) {
+  .testimoni-page {
+    flex-direction: column;
+    gap: 24px;
+    margin: 0 15px;
+  }
+}

@@ -1,0 +1,268 @@
+:root {
+  --primary: #ff6a00;
+  --primary-soft: #fff2e8;
+  --text: #111827;
+  --muted: #6b7280;
+  --border: #e5e7eb;
+  --bg: #ffffff;
+}
+
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  width: 100%;
+  background: var(--bg);
+  border-bottom: 1px solid var(--border);
+}
+
+.navbar-container {
+  max-width: 1440px;
+  margin: 0 auto;
+  padding: 18px 40px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 70px;
+}
+
+.navbar-logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-shrink: 0;
+  margin-right: 100px;
+}
+
+.navbar-logo img {
+  height: 36px;
+  width: auto;
+}
+
+.logo-text {
+  font-size: 16px;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.logo-text span {
+  color: var(--primary);
+}
+
+.navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 32px;
+  margin: 0 auto;
+}
+
+.nav-link {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text);
+  text-decoration: none;
+  position: relative;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 0;
+  height: 2px;
+  background: var(--primary);
+  transition: width 0.25s ease;
+}
+
+.nav-link:hover {
+  color: var(--primary);
+}
+
+.nav-link:hover::after {
+  width: 100%;
+}
+
+.btn-primary-nav {
+  padding: 10px 22px;
+  border-radius: 999px;
+  flex-shrink: 0;
+  margin-left: 80px;
+
+  background: var(--primary);
+  color: #ffffff !important;
+
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+
+  box-shadow: 0 12px 30px rgba(255, 106, 0, 0.25);
+  transition: all 0.25s ease;
+}
+
+.btn-primary-nav:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+.nav-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.nav-toggle span {
+  display: block;
+  width: 24px;
+  height: 2px;
+  background: var(--text);
+  margin: 5px 0;
+  transition: all 0.3s ease;
+}
+
+.nav-link:active {
+  color: var(--primary);
+}
+
+.nav-link:active::after {
+  width: 100%;
+}
+
+.navbar.scrolled {
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  border-bottom-color: transparent;
+}
+
+@media (max-width: 1024px) {
+  .nav-toggle {
+    display: block;
+  }
+
+  .navbar-container {
+    position: relative;
+  }
+
+  .navbar-menu {
+    position: absolute;
+    top: calc(100% + 8px);
+    left: 16px;
+    right: 18px;
+
+    background: var(--bg);
+    border-top: 1px solid var(--border);
+
+    flex-direction: column;
+    align-items: center;
+    gap: 14px;
+    padding: 20px;
+    display: none;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+  }
+
+  .navbar-menu.active {
+    display: flex;
+    animation: navSlide 0.25s ease;
+  }
+
+  .navbar-action {
+    display: none;
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1024px) and (orientation: portrait) {
+  .navbar-container {
+    padding: 16px 20px;
+    gap: 0;
+    justify-content: space-between;
+  }
+
+  .navbar-logo {
+    margin-right: 100px; 
+  }
+
+  .navbar-logo img {
+    height: 34px;
+  }
+
+  .logo-text {
+    font-size: 15px;
+  }
+
+  .navbar-menu {
+    gap: 30px;
+    margin: 0;
+  }
+
+  .nav-link {
+    font-size: 14px;
+    padding: 0 8px;
+  }
+
+  .btn-primary-nav {
+    margin-left: 100px; 
+    padding: 9px 18px;
+    font-size: 13px;
+  }
+}
+
+@media (max-width: 768px) {
+  .navbar-menu {
+    position: absolute;
+    top: 100%;
+    left: 12px;
+    right: 12px;
+
+    background: var(--bg);
+    border-radius: 16px;
+    border: 1px solid var(--border);
+
+    flex-direction: column;
+    gap: 14px;
+    padding: 20px;
+
+    display: none;
+
+    max-height: calc(100vh - 90px);
+    overflow-y: auto;
+    transition:
+      opacity 0.25s ease,
+      transform 0.25s ease;
+
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.12);
+  }
+
+  .navbar-menu.active {
+    display: flex;
+    animation: navSlide 0.25s ease;
+    opacity: 1;
+    transform: translateY(0);
+  }
+
+  .nav-link {
+    font-size: 16px;
+    font-weight: 600;
+    padding: 6px 0;
+    width: 100%;
+    text-align: center;
+    padding: 10px 0;
+    border-radius: 10px;
+  }
+
+  .nav-link:active {
+    background: var(--primary-soft);
+  }
+
+  .nav-toggle {
+    position: relative;
+    z-index: 1001;
+  }
+}
+
+html,
+body {
+  overflow-x: hidden;
+}

@@ -1,0 +1,138 @@
+.faq-section {
+  padding: 100px 0;
+  background: #ffffff;
+  position: relative;
+  overflow: hidden;
+}
+
+.faq-section::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 42%;
+  height: 100%;
+  background: #fff4eb;
+  z-index: 0;
+}
+
+.faq-wrapper {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: grid;
+  grid-template-columns: 1fr 1.3fr;
+  gap: 64px;
+  align-items: center;
+  padding: 0 24px;
+  position: relative;
+  z-index: 1;
+}
+
+.faq-left {
+  display: flex;
+  justify-content: center;
+}
+
+.faq-left img {
+  max-width: 360px;
+  width: 100%;
+}
+
+.faq-right h2 {
+  font-size: 28px;
+  font-weight: 800;
+  color: #ff6a00;
+  margin-bottom: 10px;
+}
+
+.faq-desc {
+  font-size: 14px;
+  color: #6b7280;
+  line-height: 1.6;
+  margin-bottom: 28px;
+}
+
+.faq-list {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.faq-item {
+  background: #ff6a00;
+  color: #fff;
+  border-radius: 14px;
+  padding: 16px 18px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+  overflow: hidden;
+}
+
+.faq-item.active {
+  background: #ff6a00;
+}
+
+.faq-item:hover {
+  background: #ff7a1a;
+}
+
+.faq-question {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.faq-icon {
+  width: 26px;
+  height: 26px;
+  background: #ffffff;
+  color: #ff6a00;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 18px;
+  transition: transform 0.3s ease;
+}
+
+.faq-item.active .faq-icon {
+  transform: rotate(90deg);
+}
+
+.faq-answer {
+  margin-top: 14px;
+  padding: 14px 16px;
+  background: #ffffff;
+  color: #ff6a00;
+  font-size: 13px;
+  line-height: 1.6;
+  border-radius: 10px;
+  border: 1px solid #ffe1cc;
+}
+
+@media (max-width: 900px) {
+  .faq-wrapper {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .faq-section::before {
+    width: 50%;
+    height: 900px;
+  }
+
+  .faq-left {
+    order: -1;
+  }
+
+  .faq-left img {
+    max-width: 280px;
+    display: none;
+  }
+
+  .faq-right {
+    text-align: center;
+  }
+}

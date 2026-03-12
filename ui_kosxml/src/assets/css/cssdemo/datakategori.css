@@ -1,0 +1,54 @@
+
+.kategori-detail h4 {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: #f9fafb;
+}
+
+.kategori-detail .info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px 20px;
+}
+
+.kategori-detail .info-grid .full {
+  grid-column: span 2;
+}
+
+.kategori-detail label {
+  font-size: 11px;
+  color: #9ca3af;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.kategori-detail p {
+  font-size: 13px;
+  color: #e5e7eb;
+}
+
+.chip.success {
+  background: rgba(34,197,94,0.18);
+  color: #22c55e;
+}
+
+.chip.muted {
+  background: rgba(255,255,255,0.12);
+  color: #d1d5db;
+}
+
+.btn-aksi {
+  background: #f59e0b;
+  border: none;
+  color: #f59e0b; 
+  font-size: 11px;
+  font-weight: 600;
+  padding: 6px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-aksi:hover {
+  opacity: 0.9;
+}

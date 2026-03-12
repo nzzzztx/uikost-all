@@ -1,0 +1,49 @@
+
+.pengeluaran-detail h4 {
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 14px;
+  color: #f9fafb;
+}
+
+.pengeluaran-detail .info-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px 20px;
+}
+
+.pengeluaran-detail .info-grid .full {
+  grid-column: span 2;
+}
+
+.pengeluaran-detail label {
+  font-size: 11px;
+  color: #9ca3af;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.pengeluaran-detail p {
+  font-size: 13px;
+  color: #e5e7eb;
+}
+
+.pengeluaran-detail .price {
+  color: #fbbf24;
+  font-weight: 600;
+}
+
+.btn-aksi {
+  background: #f59e0b;
+  border: none;
+  color: #fbbf24;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.btn-aksi:hover {
+  opacity: 0.9;
+}

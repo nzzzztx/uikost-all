@@ -1,0 +1,131 @@
+.laporan-pengeluaran label {
+  font-size: 11px;
+  color: #9ca3af;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.laporan-pengeluaran input {
+  background: #0f0f0f;
+  border: 1px solid #2a2a2a;
+  border-radius: 8px;
+  padding: 6px 10px;
+  font-size: 12px;
+  color: #f9fafb;
+}
+
+.filter-card {
+  margin-bottom: 20px;
+}
+
+.filter-row {
+  display: flex;
+  gap: 16px;
+  align-items: flex-end;
+}
+
+.filter-row > div {
+  display: flex;
+  flex-direction: column;
+}
+
+.filter-actions {
+  display: flex;
+  gap: 8px;
+  margin-left: auto;
+}
+
+.btn-success {
+  background: #22c55e;
+  border: none;
+  color: #000;
+  padding: 7px 16px;
+  border-radius: 10px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.laporan-table td,
+.laporan-table th {
+  vertical-align: middle;
+}
+
+.chip.kategori {
+  background: rgba(234,179,8,0.18);
+  color: #fbbf24;
+  font-size: 11px;
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.price {
+  font-size: 13px;
+  font-weight: 600;
+  color: #fbbf24;
+}
+
+/* ================= PRINT ================= */
+@media print {
+
+  body * {
+    visibility: hidden !important;
+  }
+
+  body {
+    margin: 0 !important;
+    padding: 0 !important;
+    background: #fff !important;
+  }
+
+  .laporan-pengeluaran .print-area,
+  .laporan-pengeluaran .print-area * {
+    visibility: visible !important;
+  }
+
+  .laporan-pengeluaran .print-area {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100vw !important;
+    min-height: 100vh !important;
+    padding: 24px !important;
+    background: #fff !important;
+    box-shadow: none !important;
+    border-radius: 0 !important;
+    overflow: visible !important;
+  }
+
+  .laporan-pengeluaran table {
+    width: 100% !important;
+    color: #000 !important;
+    font-size: 11px;
+    border-collapse: collapse !important;
+  }
+
+  .laporan-pengeluaran th {
+    background: #f3f4f6 !important;
+    color: #000 !important;
+    font-weight: 600;
+  }
+
+  .laporan-pengeluaran td {
+    color: #000 !important;
+  }
+
+  .laporan-pengeluaran .price {
+    color: #000 !important;
+    font-weight: 700;
+  }
+
+  .laporan-pengeluaran table,
+  .laporan-pengeluaran th,
+  .laporan-pengeluaran td {
+    border: 1px solid #000 !important;
+  }
+
+  .laporan-pengeluaran .table-toolbar,
+  .laporan-pengeluaran .per-page,
+  .laporan-pengeluaran .table-search {
+    display: none !important;
+  }
+}
